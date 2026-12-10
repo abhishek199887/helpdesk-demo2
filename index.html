@@ -18,6 +18,14 @@
     <li>Wait for the greeting, then speak.</li>
   </ol>
 
-  <!-- Paste your Click To Call Embedding HTML here -->
+  <script src="https://github.com/Cognigy/click-to-call-widget/releases/latest/download/webRTCWidget.js"></script>
+<script>
+  addEventListener("load", (event) => {
+    if (window.initWebRTCWidget) {
+      window.initWebRTCWidget("https://cognigy-endpoint-na1.nicecxone.com/<your-endpoint-token>");
+    }
+  });
+</script>
+
 </body>
 </html>
